@@ -1,4 +1,4 @@
-# PhonePe-Style Payment Success Rate (SR) Analysis | MySQL
+# PhonePe Payment Success Rate (SR) Analysis | MySQL
 
 **Important:** All data in this project is **simulated** for learning and portfolio purposes. It is **not** real PhonePe data. Merchants, banks and customers are fictional, and customers have only an ID code, city, age group and signup date (no personal details). The findings below describe this simulated dataset only. This is a personal project and is not affiliated with PhonePe.
 
